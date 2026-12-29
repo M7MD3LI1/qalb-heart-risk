@@ -1,0 +1,14 @@
+feature,importance_mean,importance_std
+ca,0.0638,0.0176
+cp,0.046,0.0137
+oldpeak,0.0173,0.0059
+slope,0.0107,0.0079
+exang,0.0077,0.0054
+thal,0.0075,0.009
+trestbps,0.0073,0.0078
+sex,0.0073,0.0071
+thalach,0.0054,0.0062
+fbs,0.0022,0.0012
+restecg,0.0022,0.0028
+age,0.0012,0.0015
+chol,0.0011,0.0036
